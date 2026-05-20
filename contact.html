@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact | E-Suite</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">E-Suite</a>
+
+        <ul class="nav-links" id="navLinks">
+
+            <li><a href="index.html">Home</a></li>
+
+            <li><a href="rooms.html">Rooms</a></li>
+
+            <li><a href="services.html">Services</a></li>
+
+            <li><a href="bookings.html">Booking</a></li>
+
+            <li><a href="about.html">About</a></li>
+
+            <li><a href="contact.html" class="active">Contact</a></li>
+
+        </ul>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+
+            <span></span>
+            <span></span>
+            <span></span>
+
+        </button>
+
+    </nav>
+
+    <div class="menu-overlay" id="menuOverlay"></div>
+
+</header>
+
+<!-- PAGE BANNER -->
+<section class="page-banner">
+
+    <h1>Contact Us</h1>
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-container section-padding">
+
+    <!-- CONTACT FORM -->
+    <form class="contact-form" onsubmit="event.preventDefault();">
+
+        <input
+            type="text"
+            placeholder="Your Name"
+            required
+        >
+
+        <input
+            type="email"
+            placeholder="Your Email"
+            required
+        >
+
+        <textarea
+            rows="6"
+            placeholder="Message"
+            required
+        ></textarea>
+
+        <button class="btn">
+            SEND MESSAGE
+        </button>
+
+    </form>
+
+    <!-- CONTACT INFO -->
+    <div class="contact-info">
+
+        <h3>Get In Touch</h3>
+
+        <p>
+            Email: esuite@email.com
+        </p>
+
+        <p>
+            Phone: 0912-345-6789
+        </p>
+
+        <p>
+            Location: Quezon City, Philippines
+        </p>
+
+        <p>
+            Open Daily: 8:00 AM - 10:00 PM
+        </p>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+
+            <h3>E-Suite</h3>
+
+            <p>Your luxury hotel escape.</p>
+
+        </div>
+
+        <div>
+
+            <h4>Quick Links</h4>
+
+            <a href="index.html">Home</a>
+            <a href="rooms.html">Rooms</a>
+            <a href="services.html">Services</a>
+
+        </div>
+
+        <div>
+
+            <h4>Contact</h4>
+
+            <p>0912-345-6789</p>
+
+            <p>
+                Oriental Mindoro, Bansud, Philippines
+            </p>
+
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 E-Suite Staycation. All rights reserved.
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
