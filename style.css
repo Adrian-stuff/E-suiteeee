@@ -710,7 +710,7 @@ footer {
         position: fixed;
 
         top: 0;
-        right: -100%;
+        right: -260px;
 
         width: 260px;
         height: 100vh;
